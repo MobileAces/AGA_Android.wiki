@@ -206,3 +206,5 @@
 ...
 </declare-styleable>
 ```
+
+> 출처 : [헤이딜러 안드로이드 스타일 가이드](https://github.com/PRNDcompany/android-style-guide)
