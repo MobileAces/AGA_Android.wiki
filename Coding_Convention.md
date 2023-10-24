@@ -1,1 +1,0 @@
-# Android Coding Convention
